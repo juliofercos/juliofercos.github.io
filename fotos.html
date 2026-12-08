@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="pt">
 <head>
@@ -162,27 +161,30 @@
       margin: 0 auto;
     }
 
+    /* ===== MASONRY / COLLAGE ===== */
     .photos-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.2rem;
+      columns: 3;
+      column-gap: 0;
+      width: 100%;
     }
 
     /* ===== CATEGORIAS / PASTAS ===== */
     .photo-category {
       position: relative;
-      display: block;
+      display: inline-block;
       width: 100%;
-      aspect-ratio: 16 / 10;
+      margin: 0;
+      padding: 0;
       overflow: hidden;
       text-decoration: none;
       background: #111;
+      vertical-align: top;
+      break-inside: avoid;
     }
 
     .photo-category img {
       width: 100%;
-      height: 100%;
-      object-fit: cover;
+      height: auto;
       display: block;
       opacity: 1;
       transition: opacity 0.4s ease, transform 0.6s ease;
@@ -208,7 +210,7 @@
     /* Hover */
     .photo-category:hover img {
       opacity: 0.4;
-      transform: scale(1.03);
+      transform: scale(1.02);
     }
 
     .photo-category:hover .category-title {
@@ -218,7 +220,7 @@
     /* ===== TABLET ===== */
     @media (max-width: 1000px) {
       .photos-grid {
-        grid-template-columns: repeat(2, 1fr);
+        columns: 2;
       }
     }
 
@@ -243,18 +245,13 @@
       }
 
       .photos-grid {
-        grid-template-columns: 1fr;
-        gap: 1rem;
-      }
-
-      .photo-category {
-        aspect-ratio: 16 / 10;
+        columns: 2;
       }
 
       /* Títulos sempre visíveis em mobile */
       .category-title {
         opacity: 1;
-        font-size: 1rem;
+        font-size: 0.85rem;
         background: rgba(0, 0, 0, 0.15);
       }
 
@@ -318,7 +315,7 @@
 
       <!-- RETRATOS -->
       <a href="fotos/retratos.html" class="photo-category">
-        <img src="thumbs/thumb-fotos-retratos2.jpg"alt="Retratos">
+        <img src="thumbs/thumb-fotos-retratos2.jpg" alt="Retratos">
         <span class="category-title">RETRATOS</span>
       </a>
 
@@ -346,27 +343,27 @@
         <span class="category-title">AUTOMÓVEIS</span>
       </a>
 
-       <!-- ARQUITETURA -->
+      <!-- ARQUITETURA -->
       <a href="fotos/arquitetura.html" class="photo-category">
-        <img src="thumbs/thumb-fotos-arq4.jpg" alt="Fotografia automóvel">
+        <img src="thumbs/thumb-fotos-arq4.jpg" alt="Arquitetura">
         <span class="category-title">ARQUITETURA</span>
       </a>
 
-       <!-- GRAVIDEZ -->
+      <!-- GRAVIDEZ -->
       <a href="fotos/gravidez.html" class="photo-category">
-        <img src="thumbs/thumb-fotos-gravidez1.jpg" alt="Fotografia automóvel">
+        <img src="thumbs/thumb-fotos-gravidez1.jpg" alt="Gravidez">
         <span class="category-title">GRAVIDEZ</span>
       </a>
 
-       <!-- FESTIVIDADES -->
+      <!-- FESTIVIDADES -->
       <a href="fotos/festividades.html" class="photo-category">
-        <img src="thumbs/thumb-fotos-halloween.jpg" alt="Fotografia automóvel">
+        <img src="thumbs/thumb-fotos-halloween.jpg" alt="Festividades">
         <span class="category-title">FESTIVIDADES</span>
       </a>
 
-       <!-- CONCERTOS -->
+      <!-- CONCERTOS -->
       <a href="fotos/concertos.html" class="photo-category">
-        <img src="thumbs/thumb-fotos-concerto1.jpg" alt="Fotografia automóvel">
+        <img src="thumbs/thumb-fotos-concerto1.jpg" alt="Concertos">
         <span class="category-title">CONCERTOS</span>
       </a>
 
